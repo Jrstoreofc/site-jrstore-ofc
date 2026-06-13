@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FJR OS - Afiliados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght=500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <header class="navbar">
+        <div class="navbar-grid-bg"></div> 
+        
+        <div class="logo">
+            <span class="logo-icon">🚀</span>
+        </div>
+        
+        <nav class="menu">
+        
+    
+    <div class="dropdown-engine" id="dropdownEngine">
+        <div class="dropdown-corner-tl"></div>
+        <div class="dropdown-corner-br"></div>
+        
+        <a href="planos.html" class="dropdown-link">
+            <div class="dropdown-icon-box">
+                <svg class="icon-layers-svg" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="2">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                    <polyline points="2 17 12 22 22 17"></polyline>
+                    <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+            </div>
+            <div class="dropdown-text">
+                <span class="dropdown-titulo">CONHECER PLANOS</span>
+                <span class="dropdown-subtitulo">Veja nossas opções</span>
+            </div>
+            <span class="dropdown-seta-dir">›</span>
+        </a>
+    </div>
+</div>
+        
+            </div>
+        </nav>
+        
+        <div class="nav-right">
+            <a href="https://discord.gg/MdB9qN4u3s" target="_blank" class="btn-discord">ENTRE NO DISCORD</a>
+            
+            <a href="afiliado.html" class="btn-nav btn-afiliado">
+                <span class="btn-icon icon-aperto">🤝</span> TORNE-SE AFILIADO
+            </a>
+            
+            
+                
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-afiliados-container">
+        <div class="topo-afiliados">
+            <a href="index.html" class="btn-voltar">← RETORNAR</a>
+            <h1 class="titulo-afiliados">ABA DE <span class="destaque">AFILIADOS</span></h1>
+            <p class="subtitulo-afiliados">ACESSE O ECOSSISTEMA DE ALTA PERFORMANCE DA PSIU E MONETIZE SUA REDE COM TECNOLOGIA DE PONTA.</p>
+        </div>
+
+        <div class="container-botao-vender">
+            <button class="btn-comecar-vender" id="btnAbrirCadastro">
+                <span class="icon-cifrão">$</span> COMEÇAR A VENDER
+            </button>
+        </div>
+    </main>
+
+    <div class="modal-cadastro-overlay" id="modalCadastro">
+        <div class="modal-cadastro-card">
+            <button class="btn-fechar-modal" id="btnFecharCadastro">&times;</button>
+            
+            <h2 class="modal-titulo">CRIAR SUA <span class="destaque">CONTA</span></h2>
+            <p class="modal-subtitulo">Preencha os dados abaixo para começar a faturar.</p>
+            
+            <form class="form-cadastro" onsubmit="event.preventDefault();">
+                <div class="input-grupo">
+                    <label>NOME COMPLETO</label>
+                    <input type="text" placeholder="Digite seu nome..." required>
+                </div>
+                
+                <div class="input-grupo">
+                    <label>E-MAIL</label>
+                    <input type="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="input-grupo">
+                    <label>CHAVE PIX (PARA RECEBER VALORES)</label>
+                    <input type="text" placeholder="CPF, E-mail ou Celular" required>
+                </div>
+                
+                <div class="input-grupo">
+                    <label>SENHA</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                
+                <button type="submit" class="btn-enviar-cadastro">FINALIZAR CADASTRO ➔</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 90, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": ["#ff4d4d", "#a370f7", "#00f2fe", "#ffffff"] },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.4, "random": true },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": false },
+                "move": { "enable": true, "speed": 1.2, "random": true, "out_mode": "out" }
+            }
+        });
+
+        // LÓGICA PARA ABRIR E FECHAR A TELA DE CADASTRO
+        const modal = document.getElementById('modalCadastro');
+        const btnAbrir = document.getElementById('btnAbrirCadastro');
+        const btnFechar = document.getElementById('btnFecharCadastro');
+
+        btnAbrir.addEventListener('click', () => {
+            modal.classList.add('ativo');
+        });
+
+        btnFechar.addEventListener('click', () => {
+            modal.classList.remove('ativo');
+        });
+
+        // Fecha se clicar fora da caixinha preta
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('ativo');
+            }
+        });
+    </script>
+</body>
+</html>
